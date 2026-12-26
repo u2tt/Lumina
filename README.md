@@ -5,13 +5,15 @@
   <p><strong>把本地视频，变成 macOS 桌面动态壁纸。</strong></p>
   <p><a href="https://github.com/u2tt/Lumina/releases"><strong>查看 Releases</strong></a> &nbsp;·&nbsp; <a href="https://github.com/u2tt/Lumina"><strong>浏览源码</strong></a></p>
   <p>
-    <a href="https://github.com/u2tt/Lumina/releases"><img src="https://img.shields.io/github/v/release/u2tt/Lumina" alt="Lumina 最新版本"></a>
-    <a href="LICENSE"><img src="https://img.shields.io/github/license/u2tt/Lumina" alt="MIT 许可证"></a>
-    <img src="https://img.shields.io/badge/macOS-13%2B-6e7681?logo=apple&logoColor=white" alt="macOS 13 或更新版本">
-    <img src="https://img.shields.io/badge/Apple%20Silicon-arm64-555?logo=apple&logoColor=white" alt="Apple Silicon arm64">
+    <a href="https://github.com/u2tt/Lumina/releases/latest"><img src="https://img.shields.io/github/v/release/u2tt/Lumina?display_name=tag&amp;style=flat-square" alt="Lumina 最新 Release"></a>
+    <a href="https://github.com/u2tt/Lumina/releases"><img src="https://img.shields.io/github/downloads/u2tt/Lumina/total?style=flat-square" alt="GitHub Release 下载量"></a>
+    <a href="https://github.com/u2tt/Lumina/blob/main/LICENSE"><img src="https://img.shields.io/github/license/u2tt/Lumina?style=flat-square" alt="MIT 许可证"></a>
+    <a href="https://github.com/u2tt/Lumina/stargazers"><img src="https://img.shields.io/github/stars/u2tt/Lumina?style=flat-square" alt="GitHub Stars"></a>
+    <img src="https://img.shields.io/badge/target-macOS%2013%2B-6e7681?logo=apple&amp;logoColor=white&amp;style=flat-square" alt="macOS 13+ 目标版本">
+    <img src="https://img.shields.io/badge/architecture-Apple%20Silicon%20arm64-555?logo=apple&amp;logoColor=white&amp;style=flat-square" alt="Apple Silicon arm64">
+    <img src="https://img.shields.io/badge/language-Swift-FA7343?style=flat-square" alt="Swift">
   </p>
 </div>
-
 
 Lumina 使用 Swift 和 macOS 系统框架播放本地视频。默认壁纸窗口位于系统壁纸之上、桌面图标之下；它不接收鼠标事件，也不会遮挡普通应用窗口。
 
