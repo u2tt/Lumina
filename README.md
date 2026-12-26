@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="docs/readme-assets/lumina-app-icon.png" alt="Lumina macOS 应用图标" width="128">
+  <p><sub>Lumina macOS 应用图标</sub></p>
   <h1>Lumina</h1>
   <p><strong>把本地视频，变成 macOS 桌面动态壁纸。</strong></p>
   <p><a href="https://github.com/u2tt/Lumina/releases"><strong>查看 Releases</strong></a> &nbsp;·&nbsp; <a href="https://github.com/u2tt/Lumina"><strong>浏览源码</strong></a></p>
